@@ -1,0 +1,118 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:nvidia:egl-gbm:*:*:*:*:*:*:*:*",
+      "reason": "github NVIDIA/egl-gbm"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:egl-gbm:egl-gbm:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "eglexternalplatform",
+      "gcc",
+      "libdrm-devel",
+      "libglvnd-devel",
+      "meson",
+      "pkgconfig"
+    ],
+    "Provides": [
+      "egl-gbm = 1.1.2.1-1",
+      "pkgconfig(egl-gbm)"
+    ],
+    "Requires": [
+      "egl-gbm(x86-64) = 1.1.2.1-1",
+      "eglexternalplatform",
+      "libdrm",
+      "libdrm-devel",
+      "libglvnd",
+      "libglvnd-devel"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/egl-gbm@1.1.2.1-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "f2af5013926e4fc2e0446f463c33e3e4f8a7a5f1ee60493b02f2d26cc03aff63",
+  "metadata_format": 2,
+  "package_dir": "egl-gbm",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/egl-gbm.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "egl-gbm-1.1.2.1.tar.gz",
+        "gost12": "0b5ef38903948ecc4cdac68cd4031c76117e986a884ce8425e07159915e8ca8a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "egl-gbm-1.1.2.1.tar.gz",
+        "remote_url": "https://github.com/NVIDIA/egl-gbm/archive/1.1.2.1/egl-gbm-1.1.2.1.tar.gz",
+        "sha256": "7485553525b4212842230098b12671469bddb3c37063a89383f31865aea63aef",
+        "size": 18048,
+        "token": "https://github.com/NVIDIA/egl-gbm/archive/1.1.2.1/egl-gbm-1.1.2.1.tar.gz",
+        "wanted": "egl-gbm-1.1.2.1.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.1.2.1-1",
+    "gost12": "d593c54f3524e75706f947039d1fe228245382d2244185578e5a899c38f09a1e",
+    "license": "MIT",
+    "name_tag": "egl-gbm",
+    "preprocessed_sha256": "cc15c53883f309d6f740cd6e86092ac1d937593a25033207d31ef9f7cd781a22",
+    "release": "1",
+    "sha256": "19b7629fcbcee718acbba5f56842f005de1229d2ee2959d4f4b385ed1ccd7141",
+    "summary": "NVIDIA EGL GBM library",
+    "url": "https://github.com/NVIDIA/egl-gbm",
+    "version": "1.1.2.1"
+  },
+  "upstream_hints": {
+    "github": [
+      "NVIDIA/egl-gbm"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

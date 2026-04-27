@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "egl-gbm",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.1.2.1-1",
+        "old": "1.1.2.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "egl-gbm",
+        "old": "egl-gbm"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.1.2.1",
+        "old": "1.1.2.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "egl-gbm-1.1.2.1.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "19b7629fcbcee718acbba5f56842f005de1229d2ee2959d4f4b385ed1ccd7141",
+      "exists_in_core": true,
+      "new_sha256": "19b7629fcbcee718acbba5f56842f005de1229d2ee2959d4f4b385ed1ccd7141",
+      "old_lock_sha256": "19b7629fcbcee718acbba5f56842f005de1229d2ee2959d4f4b385ed1ccd7141"
+    },
+    "spec_file": "egl-gbm.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "egl-gbm",
+  "run_id": "20260427T175349Z"
+}

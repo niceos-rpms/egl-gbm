@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/NVIDIA/egl-gbm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "egl-gbm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "egl-gbm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "19b7629fcbcee718acbba5f56842f005de1229d2ee2959d4f4b385ed1ccd7141"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f2af5013926e4fc2e0446f463c33e3e4f8a7a5f1ee60493b02f2d26cc03aff63"
+        }
+      ],
+      "purl": "pkg:rpm/egl-gbm@1.1.2.1-1",
+      "type": "library",
+      "version": "1.1.2.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7485553525b4212842230098b12671469bddb3c37063a89383f31865aea63aef"
+        }
+      ],
+      "name": "egl-gbm-1.1.2.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/NVIDIA/egl-gbm/archive/1.1.2.1/egl-gbm-1.1.2.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "egl-gbm-1.1.2.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/NVIDIA/egl-gbm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "egl-gbm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "egl-gbm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.1.2.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "19b7629fcbcee718acbba5f56842f005de1229d2ee2959d4f4b385ed1ccd7141"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "f2af5013926e4fc2e0446f463c33e3e4f8a7a5f1ee60493b02f2d26cc03aff63"
+        }
+      ],
+      "purl": "pkg:rpm/egl-gbm@1.1.2.1-1",
+      "type": "library",
+      "version": "1.1.2.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

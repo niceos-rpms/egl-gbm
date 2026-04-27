@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "egl-gbm-1.1.2.1.tar.gz",
+      "gost12": "0b5ef38903948ecc4cdac68cd4031c76117e986a884ce8425e07159915e8ca8a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "egl-gbm-1.1.2.1.tar.gz",
+      "remote_url": "https://github.com/NVIDIA/egl-gbm/archive/1.1.2.1/egl-gbm-1.1.2.1.tar.gz",
+      "sha256": "7485553525b4212842230098b12671469bddb3c37063a89383f31865aea63aef",
+      "size": 18048,
+      "token": "https://github.com/NVIDIA/egl-gbm/archive/1.1.2.1/egl-gbm-1.1.2.1.tar.gz",
+      "wanted": "egl-gbm-1.1.2.1.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "egl-gbm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.1.2.1-1",
+    "name": "egl-gbm",
+    "release": "1",
+    "version": "1.1.2.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "egl-gbm.spec",
+    "gost12": "d593c54f3524e75706f947039d1fe228245382d2244185578e5a899c38f09a1e",
+    "preprocessed_sha256": "cc15c53883f309d6f740cd6e86092ac1d937593a25033207d31ef9f7cd781a22",
+    "sha256": "19b7629fcbcee718acbba5f56842f005de1229d2ee2959d4f4b385ed1ccd7141"
+  }
+}
